@@ -1,6 +1,6 @@
 # Hakan Karateke · Portfolio
 
-Türkçe ve İngilizce, kuantum estetiğinden ilham alan kişisel portföy. Tamamen statik; veritabanı, sunucu uygulaması, hesap sistemi veya analiz servisi içermez. GitHub Pages kullanıcı sitesi olarak hazırlanmıştır.
+Türkçe ve İngilizce, açık renkli ve sade kişisel portföy. Üç alanı ayrı bölümlerde konumlar: kurumsal backend, görüntü işleme araştırması, oyun ve mobil uygulamalar. Tamamen statik; veritabanı, sunucu uygulaması, hesap sistemi veya analiz servisi içermez. GitHub Pages kullanıcı sitesi olarak hazırlanmıştır.
 
 **Site:** https://hakan-karateke.github.io
 **Depo:** `Hakan-karateke/Hakan-karateke.github.io`
@@ -21,7 +21,7 @@ Yerel adres: `http://127.0.0.1:4173`. `data/` içeriği ve `assets/` kaynakları
 
 | Dosya | İçerik |
 | --- | --- |
-| `data/profile.json` | Profil, sosyal bağlantılar, projeler, sertifikalar |
+| `data/profile.json` | Profil, sosyal bağlantılar, alanlar (`tracks`), araştırmalar (`research`), uygulamalar, sertifikalar |
 | `data/translations.json` | Türkçe ve İngilizce arayüz ve biyografi |
 | `data/privacy.json` | Mevcut yayımlanmış uygulama gizlilik politikaları |
 | `data/terms.json` | Türkçe / İngilizce kullanım koşulları ve veri silme bilgisi |
@@ -30,12 +30,10 @@ Yerel adres: `http://127.0.0.1:4173`. `data/` içeriği ve `assets/` kaynakları
 | `data/yansi-localized.json` | Yansı Almanca, Çince ve Arapça gizlilik / kullanım koşulları |
 | `scripts/legal.mjs`, `assets/legal.css` | Uygulama ikonlu sözleşme sayfaları ve RTL düzeni |
 | `assets/style.css` | Responsive tasarım |
-| `assets/app.js` | Filtreler, mobil menü ve durdurulabilir kuantum görseli |
-| `assets/quantum.js` | WebGL parçacık sahnesi, halka/küre/sarmal dönüşümleri ve Canvas yedeği |
-| `assets/experience.css` | Ana sayfanın 3B katmanları, kartlar, bölüm göstergesi ve kaydırma geçişleri |
+| `assets/app.js` | Mobil menü, dil tercihi ve etkin bölüm vurgusu |
 | `assets/language.js` | Tarayıcı dili ve elle seçilen dil |
 
-`/tr/` ve `/en/` kalıcı, önceden oluşturulmuş sayfalardır. Dilsiz adresler, varsa kaydedilmiş tercihe, yoksa tarayıcının **birincil** diline göre yönlenir. Her sayfa kendi dil kapsamına göre seçim yapar; desteklenmeyen diller İngilizceye düşer. Dil tercihi yalnızca `localStorage` içinde `hk-language` anahtarıyla saklanır. Depolama veya JavaScript kapalıysa içerik ve dil bağlantıları kullanılabilir. Arayüzdeki kuantum alanı dekoratif bir parçacık görselidir, bilimsel simülasyon değildir.
+`/tr/` ve `/en/` kalıcı, önceden oluşturulmuş sayfalardır. Dilsiz adresler, varsa kaydedilmiş tercihe, yoksa tarayıcının **birincil** diline göre yönlenir. Her sayfa kendi dil kapsamına göre seçim yapar; desteklenmeyen diller İngilizceye düşer. Dil tercihi yalnızca `localStorage` içinde `hk-language` anahtarıyla saklanır. Depolama veya JavaScript kapalıysa içerik ve dil bağlantıları kullanılabilir.
 
 ## GitHub Pages
 
@@ -66,12 +64,13 @@ Yansı adreslerinin `/tr`, `/en`, `/de`, `/zh`, `/ar`; Cep Sözlüğüm adresler
 - Kullanıcı tarafından sağlanan Türkçe / İngilizce CV'ler ve LinkedIn HTML dışa aktarımı.
 - [GitHub](https://github.com/Hakan-karateke), [LinkedIn](https://www.linkedin.com/in/hakankarateke/).
 - [Yansı](https://play.google.com/store/apps/details?id=com.hakankarateke.yansi), [Cep Sözlüğüm](https://play.google.com/store/apps/details?id=com.hakankarateke.ingilizcecepsozlugum): uygulama açıklamaları, simgeler ve ekran görüntüleri.
-- [ViT seminer çalışması](https://github.com/Hakan-karateke/lung-focused-vit-cxr), [Hasta kayıt sistemi](https://github.com/Hakan-karateke/Patient-Registration-and-Examination-System).
-- [IEEE Access yayını](https://ieeexplore.ieee.org/document/11513754/), DOI `10.1109/ACCESS.2026.3691986`.
+- Zenodo ön baskıları: [akciğer maskeleme çalışması](https://doi.org/10.5281/zenodo.23735669), [sertifikalı raster-eğri dönüşümü](https://doi.org/10.5281/zenodo.24299983). İkisi de hakemli bir dergide yayımlanmış veya incelemede değildir; sitede "Ön baskı" olarak etiketlenir.
+- [Hasta kayıt sistemi](https://github.com/Hakan-karateke/Patient-Registration-and-Examination-System).
+- [IEEE Access yayını](https://doi.org/10.1109/ACCESS.2026.3691986) (hakemli, yayımlandı).
 - [Google Play kullanıcı verisi politikası](https://support.google.com/googleplay/android-developer/answer/10144311), [GitHub gizlilik bildirimi](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
 
 Space Grotesk fontu yerel sunulur; SIL Open Font License lisansı `assets/fonts/OFL.txt` içindedir. Uygulama görselleri geliştiricinin herkese açık mağaza yayınlarından alınmıştır. Araştırma notları ve ham kaynaklar `.research/` altında yerel tutulur, Git'e eklenmez.
 
-## Hareket ve erişilebilirlik
+## Tasarım ve erişilebilirlik
 
-Ana sayfadaki `QuantumScene`, kaydırma ilerledikçe halka, küre ve çift sarmal arasında dönüşür. WebGL kullanılamıyorsa daha hafif Canvas çizimine geçer. Telefonlarda parçacık sayısı azaltılır; piksel yoğunluğu sınırlıdır. Sekme görünür değilken animasyon döngüsü durur. Sağ alttaki kontrol hareketi durdurur; sistemde `prefers-reduced-motion` açık olduğunda sahne statik, içerik geçişsiz gösterilir. Doğal kaydırma davranışı değiştirilmez. Sözleşme sayfalarına 3B sahne eklenmez.
+Açık zemin, beyaz kartlar ve her alan için ayrı bir vurgu rengi kullanılır: backend için lacivert, araştırma için petrol yeşili, oyun ve uygulamalar için mercan. Ağır animasyon veya WebGL sahnesi yoktur; `prefers-reduced-motion` açıkken geçişler kapanır. Sözleşme sayfaları aynı açık temayı kullanır.

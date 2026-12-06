@@ -40,7 +40,7 @@ test('language negotiation respects primary locale, explicit preference and bloc
   }
 });
 test('no private repository links or unrequested company project details are published',async()=>{
-  const approved=['Hakan-karateke','lung-focused-vit-cxr','Patient-Registration-and-Examination-System'];
+  const approved=['Hakan-karateke','Patient-Registration-and-Examination-System'];
   for(const file of htmlFiles){
     const html=await readFile(file,'utf8');
     for(const [,repo] of html.matchAll(/https:\/\/github\.com\/Hakan-karateke\/([^"\s<#?]+)/g))assert.ok(approved.includes(repo),`Unapproved repository: ${repo}`);
@@ -65,7 +65,8 @@ test('home pages have one primary heading, unique ids and local assets only',asy
     const ids=[...html.matchAll(/\bid="([^"]+)"/g)].map(x=>x[1]);
     assert.equal(new Set(ids).size,ids.length);
     assert.ok(!/<(?:img|script|link)[^>]+(?:src|href)="https?:/i.test(html.replace(/<link rel="(?:canonical|alternate)"[^>]+>/g,'')));
-    assert.equal([...html.matchAll(/data-category=/g)].length,4);
+    assert.equal([...html.matchAll(/class="app-card /g)].length,2);
+    assert.ok(!/lung-focused-vit|Yüksek Lisans Semineri|M\.Sc\. seminar/i.test(html));
   }
 });
 test('all supplied credentials are published in both languages with clean destination links',async()=>{
@@ -77,5 +78,16 @@ test('all supplied credentials are published in both languages with clean destin
     assert.ok(!html.includes('linkedin.com/safety/go'));
     assert.ok(!html.includes('profileId='));
     for(const c of profile.certificates)assert.ok(html.includes(c.url),`Missing credential ${c.name}`);
+  }
+});
+test('research lists the published article and both Zenodo preprints with honest status labels',async()=>{
+  const profile=JSON.parse(await readFile(path.join(root,'data/profile.json'),'utf8'));
+  assert.deepEqual(profile.research.map(r=>r.status).sort(),['preprint','preprint','published']);
+  for(const lang of ['tr','en']){
+    const html=await readFile(path.join(docs,lang,'index.html'),'utf8');
+    for(const doi of ['10.1109/ACCESS.2026.3691986','10.5281/zenodo.23735669','10.5281/zenodo.24299983'])assert.ok(html.includes(`https://doi.org/${doi}`),`Missing ${doi}`);
+    assert.equal([...html.matchAll(/class="status status-preprint"/g)].length,2);
+    assert.equal([...html.matchAll(/class="status status-published"/g)].length,1);
+    assert.ok(!/Diagnostics|under review|incelemede/i.test(html));
   }
 });

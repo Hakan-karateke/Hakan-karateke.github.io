@@ -2,7 +2,7 @@
   "name": "Hakan Karateke",
   "email": "karatekehkn@gmail.com",
   "url": "https://hakan-karateke.github.io",
-  "updated": "2026-10-11",
+  "updated": "2026-12-06",
   "links": {
     "github": "https://github.com/Hakan-karateke",
     "linkedin": "https://www.linkedin.com/in/hakankarateke/",
@@ -12,23 +12,15 @@
   },
   "skills": [
     {
-      "name": "Backend",
+      "name": "Backend & Architecture",
       "items": [
-        "C# / .NET",
-        "ASP.NET Core",
+        "C# / .NET 8–9",
+        "ASP.NET Core Web API",
+        "EF Core",
         "Clean Architecture",
         "CQRS",
+        "RBAC / JWT",
         "REST / SOAP"
-      ]
-    },
-    {
-      "name": "Frontend & Mobile",
-      "items": [
-        "React",
-        "Next.js",
-        "TypeScript",
-        "Flutter",
-        "Dart"
       ]
     },
     {
@@ -36,19 +28,29 @@
       "items": [
         "Python",
         "PyTorch",
-        "Vision Transformers",
+        "DenseNet · ConvNeXt · Swin · ViT",
         "Scikit-learn",
         "Pandas"
       ]
     },
     {
-      "name": "DevOps & Quality",
+      "name": "Frontend & Mobile",
       "items": [
+        "Flutter / Dart",
+        "React",
+        "Next.js",
+        "TypeScript"
+      ]
+    },
+    {
+      "name": "Data, DevOps & Quality",
+      "items": [
+        "SQL Server",
+        "MinIO",
+        "Hangfire",
+        "Azure DevOps CI/CD",
         "Git",
-        "Azure DevOps",
-        "CI/CD",
-        "Unit Testing",
-        "MinIO"
+        "Unit & integration testing"
       ]
     }
   ],
@@ -132,17 +134,18 @@
       "url": "https://play.google.com/store/apps/details?id=com.hakankarateke.yansi",
       "tags": [
         "Flutter",
+        "Dart",
         "Android",
-        "Game"
+        "Oyun / Game"
       ],
       "tr": {
-        "eyebrow": "01 / MOBİL OYUN",
+        "eyebrow": "MOBİL OYUN",
         "title": "Bir hamle.\nYeni bir yansıma.",
         "description": "Geçmiş hareketlerinin yankıya dönüşüp oyuna geri döndüğü bir platform oyunu. Sonsuz koşu, tırmanma, labirent ve yerel iki kişilik modlar.",
         "cta": "Google Play'de keşfet"
       },
       "en": {
-        "eyebrow": "01 / MOBILE GAME",
+        "eyebrow": "MOBILE GAME",
         "title": "One move.\nA new reflection.",
         "description": "A platform game where your past movements return as echoes. Explore endless running, climbing, mazes and local two-player modes.",
         "cta": "Explore on Google Play"
@@ -155,43 +158,21 @@
       "url": "https://play.google.com/store/apps/details?id=com.hakankarateke.ingilizcecepsozlugum",
       "tags": [
         "Flutter",
+        "Dart",
         "Android",
         "Learning"
       ],
       "tr": {
-        "eyebrow": "02 / MOBİL UYGULAMA",
+        "eyebrow": "DİL ÖĞRENME UYGULAMASI",
         "title": "Yeni kelimeler.\nYeni olasılıklar.",
         "description": "Aralıklı tekrar, etkileşimli alıştırmalar ve telaffuz çalışmalarıyla İngilizce kelime öğrenimi. Flutter ile geliştirdiğim, Google Play’de yayımlanan uygulama.",
         "cta": "Google Play'de keşfet"
       },
       "en": {
-        "eyebrow": "02 / MOBILE APP",
+        "eyebrow": "LANGUAGE LEARNING APP",
         "title": "New words.\nNew possibilities.",
         "description": "English vocabulary learning with spaced repetition, interactive exercises and pronunciation practice. Built with Flutter and published on Google Play.",
         "cta": "Explore on Google Play"
-      }
-    },
-    {
-      "id": "lung-focused-vit-cxr",
-      "type": "research",
-      "name": "Lung-Focused ViT",
-      "url": "https://github.com/Hakan-karateke/lung-focused-vit-cxr",
-      "tags": [
-        "Python",
-        "PyTorch",
-        "ViT-B/16"
-      ],
-      "tr": {
-        "eyebrow": "03 / YÜKSEK LİSANS SEMİNERİ",
-        "title": "Görüntünün ötesini anlamak.",
-        "description": "Göğüs radyografilerinde pnömoni sınıflandırması: anatomik akciğer maskelemesi, kısayol öğrenmesi analizi ve bağımsız veri kümelerinde harici doğrulama.",
-        "cta": "Araştırmayı incele"
-      },
-      "en": {
-        "eyebrow": "03 / M.SC. SEMINAR",
-        "title": "Understanding beyond the image.",
-        "description": "Pneumonia classification in chest radiographs through anatomical lung masking, shortcut learning analysis and external validation on independent datasets.",
-        "cta": "Explore the research"
       }
     },
     {
@@ -205,26 +186,140 @@
         "Algorithms"
       ],
       "tr": {
-        "eyebrow": "04 / AÇIK KAYNAK",
+        "eyebrow": "AÇIK KAYNAK",
         "title": "Temellerden başlayan mühendislik.",
         "description": "Veri yapıları ve algoritmalarla geliştirilen hasta kayıt ve muayene sistemi. C diliyle veri organizasyonu ve işlem akışları üzerine bir akademik proje.",
         "cta": "Kaynak kodunu incele"
       },
       "en": {
-        "eyebrow": "04 / OPEN SOURCE",
+        "eyebrow": "OPEN SOURCE",
         "title": "Engineering from first principles.",
         "description": "An academic patient registration and examination system built with data structures and algorithms in C, exploring data organization and processing workflows.",
         "cta": "Explore the source"
       }
     }
   ],
-  "publication": {
-    "title": "Deep Tabular and Sequential Models for Robust SCADA Cybersecurity Using the Custom-Built SCADANet Dataset",
-    "authors": "M. T. Yilmaz, E. Algul, O. Polat, F. Dogan & H. Karateke",
-    "venue": "IEEE Access · 2026",
-    "doi": "10.1109/ACCESS.2026.3691986",
-    "url": "https://ieeexplore.ieee.org/document/11513754/",
-    "tr": "SCADA sistemlerinde siber saldırı tespitini derin öğrenme modelleriyle ele alan makalenin ortak yazarıyım. Çalışmada kullanılan SCADANet veri kümesinin hazırlanmasına katkı sağladım.",
-    "en": "I co-authored this study on deep learning for cyberattack detection in SCADA systems, contributing to the construction of the custom SCADANet dataset."
-  }
+  "tracks": [
+    {
+      "id": "engineering",
+      "tr": {
+        "label": "Kurumsal backend",
+        "text": ".NET ile güvenilir, test edilmiş ve ölçeklenebilir kurumsal sistemler.",
+        "meta": "Limak Technology · 2024'ten beri"
+      },
+      "en": {
+        "label": "Enterprise backend",
+        "text": "Reliable, well-tested and scalable enterprise systems on .NET.",
+        "meta": "Limak Technology · since 2024"
+      }
+    },
+    {
+      "id": "research",
+      "tr": {
+        "label": "Görüntü işleme araştırması",
+        "text": "Göğüs röntgeni modellerinde kısayol öğrenmesi ve kanıtlanabilir görüntü–vektör dönüşümü.",
+        "meta": "Fırat Üniversitesi · Yüksek lisans"
+      },
+      "en": {
+        "label": "Image analysis research",
+        "text": "Shortcut learning in chest X-ray models and certified raster-to-vector conversion.",
+        "meta": "Fırat University · M.Sc."
+      }
+    },
+    {
+      "id": "apps",
+      "tr": {
+        "label": "Oyun & mobil uygulama",
+        "text": "Google Play'de yayında bir oyun ve bir İngilizce öğrenme uygulaması.",
+        "meta": "Flutter · Bağımsız geliştirici"
+      },
+      "en": {
+        "label": "Games & mobile apps",
+        "text": "A published game and an English learning app on Google Play.",
+        "meta": "Flutter · Independent developer"
+      }
+    }
+  ],
+  "research": [
+    {
+      "id": "lung-masking",
+      "status": "preprint",
+      "year": "2026",
+      "authors": "H. Karateke, G. Karaduman",
+      "title": "Lung Masking in Chest Radiograph Pneumonia Classification: A Leakage-Controlled Factorial Study of Discrimination, Lesion-Level Grounding and Shortcut Reliance",
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.23735669",
+      "url": "https://doi.org/10.5281/zenodo.23735669",
+      "tags": [
+        "PyTorch",
+        "DenseNet-121",
+        "ConvNeXt-T",
+        "Swin-T",
+        "ViT-B/16",
+        "RSNA · NIH · VinDr-CXR"
+      ],
+      "tr": {
+        "role": "YÜKSEK LİSANS TEZİ · BİRİNCİ YAZAR",
+        "summary": "Akciğer maskelemesinin göğüs röntgeni sınıflandırıcılarına etkisini, kırpmanın etkisinden ayırarak sızıntı kontrollü faktöriyel bir tasarımla ölçtüm: 4 mimari, 3 girdi türü, 36 model ve üç bağımsız yetişkin kohortunda harici doğrulama.",
+        "finding": "Maskeleme modelin kanıtını radyolog lezyon kutularına yoğunlaştırıyor; ancak kısayol öğrenmesine karşı tek başına bir güvence değil."
+      },
+      "en": {
+        "role": "M.SC. THESIS · FIRST AUTHOR",
+        "summary": "I quantified the effect of lung masking on chest radiograph classifiers, separated from the cropping it entails, in a leakage-controlled factorial design: 4 architectures, 3 input types, 36 models and external validation on three independent adult cohorts.",
+        "finding": "Masking concentrates model evidence on radiologist lesion boxes, but it is a grounding intervention, not a safeguard against shortcuts."
+      }
+    },
+    {
+      "id": "raster-to-curve",
+      "status": "preprint",
+      "year": "2026",
+      "authors": "H. Karateke, G. Karaduman",
+      "title": "Certified Raster-to-Curve Conversion: Verified Hausdorff Bounds, Topology Certificates and Provably Minimal Polygons for Binary Shapes",
+      "venue": "Zenodo",
+      "doi": "10.5281/zenodo.24299983",
+      "url": "https://doi.org/10.5281/zenodo.24299983",
+      "tags": [
+        "Computational geometry",
+        "Exact arithmetic",
+        "Vectorization",
+        "Optimization"
+      ],
+      "tr": {
+        "role": "BİRİNCİ YAZAR",
+        "summary": "İkili görüntüleri eğrilere dönüştürürken hatayı ve topolojiyi örneklemeyle değil, bağımsız bir denetleyicinin yeniden doğrulayabildiği sertifikalarla garanti eden bir yöntem: doğrulanmış Hausdorff sınırları, topoloji sertifikaları ve kanıtlanabilir en az kenarlı çokgenler.",
+        "finding": "2050 ikon ve 8200 örnekte yaygın Ramer–Douglas–Peucker sezgiseli, 1 piksel toleransta en az kenar sayısının medyan 2,8 katını kullanıyor."
+      },
+      "en": {
+        "role": "FIRST AUTHOR",
+        "summary": "A raster-to-curve method whose error and topology are guaranteed by certificates that an independent checker re-derives, instead of being measured by sampling: verified Hausdorff bounds, topology certificates and provably minimal polygons.",
+        "finding": "Across 2,050 icons and 8,200 instances, the common Ramer–Douglas–Peucker heuristic uses a median 2.8× the minimal number of edges at a one-pixel tolerance."
+      }
+    },
+    {
+      "id": "scadanet",
+      "status": "published",
+      "year": "2026",
+      "authors": "M. T. Yilmaz, E. Algul, O. Polat, F. Doğan, H. Karateke",
+      "title": "Deep Tabular and Sequential Models for Robust SCADA Cybersecurity Using the Custom-Built SCADANet Dataset",
+      "venue": "IEEE Access, vol. 14, pp. 77736–77755",
+      "doi": "10.1109/ACCESS.2026.3691986",
+      "url": "https://doi.org/10.1109/ACCESS.2026.3691986",
+      "tags": [
+        "Deep learning",
+        "Cybersecurity",
+        "SCADA",
+        "Critical infrastructure protection"
+      ],
+      "tr": {
+        "role": "ORTAK YAZAR · VERİ KÜMESİ",
+        "summary": "SCADA sistemlerinde siber saldırı tespitini derin tablo ve dizi modelleriyle ele alan makalenin ortak yazarıyım; çalışmada kullanılan SCADANet veri kümesinin hazırlanmasına katkı sağladım.",
+        "finding": ""
+      },
+      "en": {
+        "role": "CO-AUTHOR · DATASET",
+        "summary": "I co-authored this study on deep tabular and sequential models for cyberattack detection in SCADA systems, contributing to the construction of the custom SCADANet dataset.",
+        "finding": ""
+      }
+    }
+  ]
 }
