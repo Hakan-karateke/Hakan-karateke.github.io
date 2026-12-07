@@ -6,16 +6,16 @@
 .document-heading>div{min-width:0}
 .document-heading .eyebrow{margin-bottom:12px}
 .document-heading h1{font-size:clamp(29px,4vw,49px);line-height:1.2;letter-spacing:-.035em;margin:0;overflow-wrap:anywhere;hyphens:auto}
-.document-app-icon{width:80px;height:80px;flex-shrink:0;border-radius:19px;border:1px solid var(--line);box-shadow:0 8px 24px rgb(27 29 35 / .12)}
-.document-languages{display:flex;align-items:center;gap:22px;padding:18px 22px;border:1px solid var(--line);background:var(--surface);border-radius:var(--radius);margin-bottom:26px}
+.document-app-icon{width:80px;height:80px;flex-shrink:0;border:2px solid var(--ink);box-shadow:var(--shadow-sm)}
+.document-languages{display:flex;align-items:center;gap:22px;padding:18px 22px;border:2px solid var(--ink);background:var(--surface);box-shadow:var(--shadow);margin-bottom:26px}
 .document-language-label{font-size:12px;color:var(--muted);flex-shrink:0}
 .document-languages>div{display:flex;gap:6px;flex-wrap:wrap}
-.document-languages a{display:flex;align-items:center;justify-content:center;min-height:42px;padding:9px 17px;border-radius:7px;border:1px solid transparent;font-size:14px;color:var(--muted)}
+.document-languages a{display:flex;align-items:center;justify-content:center;min-height:42px;padding:9px 17px;border:2px solid transparent;font:700 13px var(--mono);color:var(--muted)}
 .document-languages a:hover{background:var(--surface-2);border-color:var(--line-strong);color:var(--text)}
 .document-languages a[aria-current]{background:var(--text);color:#fff;border-color:var(--text)}
-.document-tabs{display:flex;gap:22px;flex-wrap:wrap;border-bottom:1px solid var(--line);margin-bottom:20px}
-.document-tabs a{display:block;padding:12px 0;border-bottom:2px solid transparent;font-size:14px;font-weight:600;color:var(--muted)}
-.document-tabs a[aria-current]{color:var(--accent);border-color:var(--accent)}
+.document-tabs{display:flex;gap:22px;flex-wrap:wrap;border-bottom:2px solid var(--ink);margin-bottom:20px}
+.document-tabs a{display:block;padding:12px 0;border-bottom:4px solid transparent;font:700 13px var(--mono);color:var(--muted)}
+.document-tabs a[aria-current]{color:var(--ink);border-color:var(--blue)}
 .app-document .document-meta{font-size:12px}
 .app-document .document-layout{margin-top:38px}
 .app-document .toc{top:26px}

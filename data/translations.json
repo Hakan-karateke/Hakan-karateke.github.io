@@ -11,15 +11,15 @@
     "contact": "İletişime geç",
     "skip": "İçeriğe geç",
     "menu": "Menüyü aç / kapat",
-    "heroKicker": "BİLGİSAYAR MÜHENDİSİ · BACKEND POZİSYONLARINA AÇIK",
+    "heroKicker": "BİLGİSAYAR MÜHENDİSİ · YENİ FIRSATLARA AÇIK",
     "heroLead": "Kurumsal sistemler kuruyorum,",
     "heroAccent": "görüntü modellerini sorguluyorum, oyunlar tasarlıyorum.",
-    "heroText": "Limak Technology'de 2+ yıl boyunca .NET ile kurumsal backend sistemleri geliştirdim ve şimdi yeni backend pozisyonlarına açığım. Fırat Üniversitesi'ndeki yüksek lisansımda medikal görüntü işleme ve güvenilir yapay zekâ üzerine çalışıyor, boş zamanlarımda Flutter ile oyun ve uygulama yayımlıyorum.",
+    "heroText": "Limak Technology'de 2+ yıl boyunca .NET ile kurumsal backend sistemleri geliştirdim ve şimdi yeni fırsatlara açığım. Fırat Üniversitesi'ndeki yüksek lisansımda medikal görüntü işleme ve güvenilir yapay zekâ üzerine çalışıyor, boş zamanlarımda Flutter ile oyun ve uygulama yayımlıyorum.",
     "explore": "Çalışmalarıma göz at",
     "location": "ADANA, TÜRKİYE",
     "aboutKicker": "04 / HAKKIMDA",
     "aboutTitle": "Merakla başlayan,\nmühendislikle şekillenen.",
-    "aboutText": "Ben Hakan. Bingöl Üniversitesi Bilgisayar Mühendisliği'nden mezun oldum, Temmuz 2024'ten Aralık 2026'ya kadar Limak Technology'de yazılım geliştirdim ve Fırat Üniversitesi'nde yüksek lisans yapıyorum. Şu an kurumsal backend pozisyonlarına açığım.",
+    "aboutText": "Ben Hakan. Bingöl Üniversitesi Bilgisayar Mühendisliği'nden mezun oldum, Temmuz 2024'ten Aralık 2026'ya kadar Limak Technology'de yazılım geliştirdim ve Fırat Üniversitesi'nde yüksek lisans yapıyorum. Şu an yeni fırsatlara açığım.",
     "aboutText2": "İş hayatımda güvenilir kurumsal sistemler, akademide ölçülebilir ve tekrarlanabilir araştırmalar, kişisel projelerimde ise insanların gerçekten kullandığı ürünler geliştiriyorum. Üçünü birbirinden ayrı tutuyor ama aynı özenle yürütüyorum.",
     "viewGithub": "GitHub profilim",
     "privacy": "Gizlilik politikası",
@@ -74,8 +74,8 @@
     "certificatesText": "Yapay zekâdan yazılım geliştirmeye, sürekli öğrenmenin izleri.",
     "certificatesCta": "Tüm sertifikaları incele",
     "contactKicker": "05 / İLETİŞİM",
-    "contactTitle": "Bir proje, bir araştırma\nya da sadece merhaba.",
-    "contactText": "Backend pozisyonlarına açığım. İş fırsatları, görüntü işleme araştırmaları veya mobil oyunlar üzerine konuşmak isterseniz yazın.",
+    "contactTitle": "Bir sonraki projede\nbirlikte çalışalım",
+    "contactText": "Yeni fırsatlara açığım. Yazılım mühendisliği, görüntü işleme araştırmaları veya mobil oyunlar üzerine konuşmak isterseniz yazın.",
     "mail": "E-posta gönder",
     "backTop": "Başa dön",
     "footerNote": "Merakla tasarlandı. Özenle geliştirildi.",
@@ -107,7 +107,31 @@
     "appsIntro": "Tasarımından yayımlanmasına kadar kendim geliştirdiğim, Google Play'de yayında olan oyun ve uygulamalar.",
     "playDev": "Google Play geliştirici sayfam",
     "skills": "Teknik yetkinlikler",
-    "openSource": "Açık kaynak"
+    "openSource": "Açık kaynak",
+    "statement": "Üç ayrı masada çalışıyorum: kurumsal sistemlerin güvenilir olması gereken yerde, tıbbi görüntü modellerinin sorgulandığı yerde ve oyunların gerçekten oynandığı yerde. Hepsinde aynı soruyu soruyorum: Bu gerçekten çalışıyor mu, ve bunu nasıl kanıtlarım?",
+    "stats": [
+      [
+        "2+",
+        "yıl kurumsal .NET backend geliştirme"
+      ],
+      [
+        "36",
+        "model, tek bir sızıntı kontrollü deneyde eğitildi"
+      ],
+      [
+        "8.200",
+        "örnekte sertifikalı görüntü–eğri dönüşümü"
+      ],
+      [
+        "2",
+        "uygulama Google Play'de yayında"
+      ]
+    ],
+    "logTitle": "git log --kariyer",
+    "toolbox": "Araç kutusu",
+    "toolboxHint": "Tuşların üzerine gel.",
+    "terminalTitle": "profil.api — yanıt",
+    "marquee": "İNŞA ET · TEST ET · KANITLA · YAYINLA"
   },
   "en": {
     "title": "Hakan Karateke — Backend Engineer, Researcher, Game Developer",
@@ -121,15 +145,15 @@
     "contact": "Let's connect",
     "skip": "Skip to content",
     "menu": "Toggle menu",
-    "heroKicker": "COMPUTER ENGINEER · OPEN TO BACKEND ROLES",
+    "heroKicker": "COMPUTER ENGINEER · OPEN TO NEW OPPORTUNITIES",
     "heroLead": "I build enterprise systems,",
     "heroAccent": "question image models and design games.",
-    "heroText": "I spent 2+ years building enterprise backend systems on .NET at Limak Technology and am now open to new backend roles. In my M.Sc. at Fırat University I research medical image analysis and trustworthy AI, and in my own time I publish games and apps built with Flutter.",
+    "heroText": "I spent 2+ years building enterprise backend systems on .NET at Limak Technology and am now open to new opportunities. In my M.Sc. at Fırat University I research medical image analysis and trustworthy AI, and in my own time I publish games and apps built with Flutter.",
     "explore": "Explore my work",
     "location": "ADANA, TÜRKİYE",
     "aboutKicker": "04 / ABOUT",
     "aboutTitle": "Driven by curiosity.\nShaped by engineering.",
-    "aboutText": "I'm Hakan. I graduated in Computer Engineering from Bingöl University, developed software at Limak Technology from July 2024 to December 2026 and am pursuing an M.Sc. at Fırat University. I am currently open to enterprise backend roles.",
+    "aboutText": "I'm Hakan. I graduated in Computer Engineering from Bingöl University, developed software at Limak Technology from July 2024 to December 2026 and am pursuing an M.Sc. at Fırat University. I am currently open to new opportunities.",
     "aboutText2": "At work I build reliable enterprise systems, in academia I aim for measurable, reproducible research, and in my own projects I ship products people actually use. I keep the three apart, and give each the same care.",
     "viewGithub": "My GitHub profile",
     "privacy": "Privacy policy",
@@ -184,8 +208,8 @@
     "certificatesText": "A continuous learning journey, from artificial intelligence to software development.",
     "certificatesCta": "View all certificates",
     "contactKicker": "05 / GET IN TOUCH",
-    "contactTitle": "A project, a research idea\nor just hello.",
-    "contactText": "I'm open to backend roles. Write to me about job opportunities, image analysis research or mobile games.",
+    "contactTitle": "Let's build\nthe next thing together",
+    "contactText": "I'm open to new opportunities. Write to me about software engineering, image analysis research or mobile games.",
     "mail": "Send an email",
     "backTop": "Back to top",
     "footerNote": "Designed with curiosity. Built with care.",
@@ -217,6 +241,30 @@
     "appsIntro": "A game and an app I designed, built and published on Google Play myself.",
     "playDev": "My Google Play developer page",
     "skills": "Technical skills",
-    "openSource": "Open source"
+    "openSource": "Open source",
+    "statement": "I work at three different desks: where enterprise systems have to be reliable, where medical image models get questioned, and where games actually get played. At each one I ask the same question: does this really work, and how do I prove it?",
+    "stats": [
+      [
+        "2+",
+        "years of enterprise .NET backend development"
+      ],
+      [
+        "36",
+        "models trained in one leakage-controlled study"
+      ],
+      [
+        "8,200",
+        "instances of certified raster-to-curve conversion"
+      ],
+      [
+        "2",
+        "apps published on Google Play"
+      ]
+    ],
+    "logTitle": "git log --career",
+    "toolbox": "Toolbox",
+    "toolboxHint": "Hover over the keys.",
+    "terminalTitle": "profile.api — response",
+    "marquee": "BUILD · TEST · PROVE · SHIP"
   }
 }
