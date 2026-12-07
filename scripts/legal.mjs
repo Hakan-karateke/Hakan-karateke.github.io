@@ -12,14 +12,14 @@ export function renderAppDocument({lang,app,type,document,auto=false,profile,loc
   });
   const types=app.id==='cep-sozlugum'?['privacy','terms','delete-account']:['privacy','terms'];
   return `<!doctype html><html lang="${lang}"${lang==='ar'?' dir="rtl"':''}><head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f6efd9">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#eef1f5">
 <title>${escape(title)} — Hakan Karateke</title><meta name="description" content="${escape(title)}. Hakan Karateke.">
 <link rel="canonical" href="${url}">${languages.map(l=>`<link rel="alternate" hreflang="${l}" href="${profile.url}/${l}/${route}">`).join('')}<link rel="alternate" hreflang="x-default" href="${profile.url}/${route}">
 <meta property="og:type" content="website"><meta property="og:title" content="${escape(title)}"><meta property="og:url" content="${url}"><meta property="og:image" content="${profile.url}/assets/${app.id}-icon.webp">
 <link rel="icon" href="/assets/${app.id}-icon.webp" type="image/webp"><link rel="stylesheet" href="/assets/style.css?v=${versions['style.css']}"><link rel="stylesheet" href="/assets/legal.css?v=${versions['legal.css']}">
 <script src="/assets/language.js?v=${versions['language.js']}"></script>${auto?`<script>window.chooseLanguage(${JSON.stringify(route)},${JSON.stringify(languages)});</script>`:''}
 </head><body id="top" class="app-document"><a class="skip" href="#main">${t.skip}</a>
-<header class="site-header"><div class="container header-inner"><a class="brand" href="/${homeLang}/" aria-label="Hakan Karateke"><span class="brand-name" dir="ltr">&lt;Hakan/K&gt;</span></a><nav class="legal-header-nav" aria-label="${t.legal}"><a href="/${homeLang}/">${t.home}</a><a href="/${homeLang}/legal/">${t.legal}</a></nav></div></header>
+<header class="site-header"><div class="container header-inner"><a class="brand" href="/${homeLang}/" aria-label="Hakan Karateke"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="brand-name" dir="ltr">hakan<b>.</b>karateke</span></a><nav class="legal-header-nav" aria-label="${t.legal}"><a href="/${homeLang}/">${t.home}</a><a href="/${homeLang}/legal/">${t.legal}</a></nav></div></header>
 <main id="main" class="container legal-main"><div class="document-heading"><img class="document-app-icon" src="/assets/${app.id}-icon.webp" alt="${escape(app.name)}" width="80" height="80"><div><p class="eyebrow">${t.documents}</p><h1>${escape(title)}</h1></div></div>
 <nav class="document-languages" aria-label="${t.language}"><span class="document-language-label">${t.language}</span><div>${languages.map(l=>`<a href="/${l}/${route}" lang="${l}" hreflang="${l}" dir="auto" data-language="${l}"${l===lang?' aria-current="page"':''}>${ui[l].name}</a>`).join('')}</div></nav>
 <nav class="document-tabs" aria-label="${t.documents}">${types.map(kind=>`<a href="/${lang}/apps/${app.id}/${kind}/"${kind===type?' aria-current="page"':''}>${t[kind==='delete-account'?'deletion':kind]}</a>`).join('')}</nav>
