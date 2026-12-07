@@ -204,13 +204,13 @@
       "id": "engineering",
       "tr": {
         "label": "Kurumsal backend",
-        "text": ".NET ile güvenilir, test edilmiş ve ölçeklenebilir kurumsal sistemler.",
-        "meta": "Limak Technology · 2024'ten beri"
+        "text": ".NET ile 2+ yıl güvenilir, test edilmiş ve ölçeklenebilir kurumsal sistemler.",
+        "meta": "Limak Technology · 2024–2026"
       },
       "en": {
         "label": "Enterprise backend",
-        "text": "Reliable, well-tested and scalable enterprise systems on .NET.",
-        "meta": "Limak Technology · since 2024"
+        "text": "2+ years of reliable, well-tested and scalable enterprise systems on .NET.",
+        "meta": "Limak Technology · 2024–2026"
       }
     },
     {

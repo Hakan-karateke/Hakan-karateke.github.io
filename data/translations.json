@@ -11,15 +11,15 @@
     "contact": "İletişime geç",
     "skip": "İçeriğe geç",
     "menu": "Menüyü aç / kapat",
-    "heroKicker": "BİLGİSAYAR MÜHENDİSİ · ADANA",
+    "heroKicker": "BİLGİSAYAR MÜHENDİSİ · BACKEND POZİSYONLARINA AÇIK",
     "heroLead": "Kurumsal sistemler kuruyorum,",
     "heroAccent": "görüntü modellerini sorguluyorum, oyunlar tasarlıyorum.",
-    "heroText": "Gündüzleri Limak Technology'de .NET ile kurumsal backend sistemleri geliştiriyorum. Fırat Üniversitesi'ndeki yüksek lisansımda medikal görüntü işleme ve güvenilir yapay zekâ üzerine çalışıyor, boş zamanlarımda Flutter ile oyun ve uygulama yayımlıyorum.",
+    "heroText": "Limak Technology'de 2+ yıl boyunca .NET ile kurumsal backend sistemleri geliştirdim ve şimdi yeni backend pozisyonlarına açığım. Fırat Üniversitesi'ndeki yüksek lisansımda medikal görüntü işleme ve güvenilir yapay zekâ üzerine çalışıyor, boş zamanlarımda Flutter ile oyun ve uygulama yayımlıyorum.",
     "explore": "Çalışmalarıma göz at",
     "location": "ADANA, TÜRKİYE",
     "aboutKicker": "04 / HAKKIMDA",
     "aboutTitle": "Merakla başlayan,\nmühendislikle şekillenen.",
-    "aboutText": "Ben Hakan. Bingöl Üniversitesi Bilgisayar Mühendisliği'nden mezun oldum; Limak Technology'de yazılım geliştiriyor, Fırat Üniversitesi'nde yüksek lisans yapıyorum.",
+    "aboutText": "Ben Hakan. Bingöl Üniversitesi Bilgisayar Mühendisliği'nden mezun oldum, Temmuz 2024'ten Aralık 2026'ya kadar Limak Technology'de yazılım geliştirdim ve Fırat Üniversitesi'nde yüksek lisans yapıyorum. Şu an kurumsal backend pozisyonlarına açığım.",
     "aboutText2": "İş hayatımda güvenilir kurumsal sistemler, akademide ölçülebilir ve tekrarlanabilir araştırmalar, kişisel projelerimde ise insanların gerçekten kullandığı ürünler geliştiriyorum. Üçünü birbirinden ayrı tutuyor ama aynı özenle yürütüyorum.",
     "viewGithub": "GitHub profilim",
     "privacy": "Gizlilik politikası",
@@ -32,7 +32,7 @@
     "education": "Eğitim",
     "experienceItems": [
       {
-        "date": "HAZ 2025 — DEVAM",
+        "date": "HAZ 2025 — ARA 2026",
         "title": "Associate Software Developer",
         "place": "Limak Technology",
         "text": "Kurumsal .NET Web API sistemleri (Clean Architecture, CQRS, RBAC), zamanlanmış entegrasyon servisleri, Flutter istemcisi, Azure DevOps CI/CD ve test altyapısı."
@@ -61,7 +61,7 @@
         "date": "ŞUB 2026 — DEVAM",
         "title": "Bilgisayar Mühendisliği",
         "place": "Fırat Üniversitesi · Yüksek Lisans",
-        "text": "Tez: göğüs röntgeni pnömoni sınıflandırmasında akciğer maskelemesi ve kısayol öğrenmesi. Derin öğrenme, medikal görüntü analizi, model genellemesi."
+        "text": "Tez: göğüs röntgeni sınıflandırmasında kısayol öğrenme ve açıklanabilirlik. Derin öğrenme, medikal görüntü analizi, model genellemesi."
       },
       {
         "date": "EYL 2021 — HAZ 2025",
@@ -75,7 +75,7 @@
     "certificatesCta": "Tüm sertifikaları incele",
     "contactKicker": "05 / İLETİŞİM",
     "contactTitle": "Bir proje, bir araştırma\nya da sadece merhaba.",
-    "contactText": "Backend mühendisliği, görüntü işleme araştırmaları veya mobil oyunlar üzerine konuşmak isterseniz yazın.",
+    "contactText": "Backend pozisyonlarına açığım. İş fırsatları, görüntü işleme araştırmaları veya mobil oyunlar üzerine konuşmak isterseniz yazın.",
     "mail": "E-posta gönder",
     "backTop": "Başa dön",
     "footerNote": "Merakla tasarlandı. Özenle geliştirildi.",
@@ -94,7 +94,7 @@
     "tracksLabel": "Üç alan, tek mühendislik disiplini",
     "engKicker": "01 / KURUMSAL BACKEND",
     "engTitle": "Sağlam temeller,\ntest edilmiş sistemler.",
-    "engText": "Limak Technology'de kurumsal ölçekte .NET sistemleri geliştiriyorum: Clean Architecture ve CQRS ile tasarlanan Web API'ler, rol tabanlı yetkilendirme, zamanlanmış entegrasyon servisleri, Azure DevOps ile CI/CD ve her katmanda otomatik testler.",
+    "engText": "Limak Technology'de kurumsal ölçekte .NET sistemleri geliştirdim: Clean Architecture ve CQRS ile tasarlanan Web API'ler, rol tabanlı yetkilendirme, zamanlanmış entegrasyon servisleri, Azure DevOps ile CI/CD ve her katmanda otomatik testler.",
     "researchIntro": "Göğüs röntgeni sınıflandırıcılarının gerçekten akciğere mi yoksa kısayollara mı baktığını ve görüntüden vektöre dönüşümün kanıtla nasıl garanti edilebileceğini araştırıyorum.",
     "statusPublished": "Hakemli dergi · Yayımlandı",
     "statusPreprint": "Ön baskı · Zenodo",
@@ -121,15 +121,15 @@
     "contact": "Let's connect",
     "skip": "Skip to content",
     "menu": "Toggle menu",
-    "heroKicker": "COMPUTER ENGINEER · ADANA, TÜRKİYE",
+    "heroKicker": "COMPUTER ENGINEER · OPEN TO BACKEND ROLES",
     "heroLead": "I build enterprise systems,",
     "heroAccent": "question image models and design games.",
-    "heroText": "By day I develop enterprise backend systems on .NET at Limak Technology. In my M.Sc. at Fırat University I research medical image analysis and trustworthy AI, and in my own time I publish games and apps built with Flutter.",
+    "heroText": "I spent 2+ years building enterprise backend systems on .NET at Limak Technology and am now open to new backend roles. In my M.Sc. at Fırat University I research medical image analysis and trustworthy AI, and in my own time I publish games and apps built with Flutter.",
     "explore": "Explore my work",
     "location": "ADANA, TÜRKİYE",
     "aboutKicker": "04 / ABOUT",
     "aboutTitle": "Driven by curiosity.\nShaped by engineering.",
-    "aboutText": "I'm Hakan. I graduated in Computer Engineering from Bingöl University, develop software at Limak Technology and am pursuing an M.Sc. at Fırat University.",
+    "aboutText": "I'm Hakan. I graduated in Computer Engineering from Bingöl University, developed software at Limak Technology from July 2024 to December 2026 and am pursuing an M.Sc. at Fırat University. I am currently open to enterprise backend roles.",
     "aboutText2": "At work I build reliable enterprise systems, in academia I aim for measurable, reproducible research, and in my own projects I ship products people actually use. I keep the three apart, and give each the same care.",
     "viewGithub": "My GitHub profile",
     "privacy": "Privacy policy",
@@ -142,7 +142,7 @@
     "education": "Education",
     "experienceItems": [
       {
-        "date": "JUN 2025 — PRESENT",
+        "date": "JUN 2025 — DEC 2026",
         "title": "Associate Software Developer",
         "place": "Limak Technology",
         "text": "Enterprise .NET Web API systems (Clean Architecture, CQRS, RBAC), scheduled integration services, a Flutter client, Azure DevOps CI/CD and test infrastructure."
@@ -171,7 +171,7 @@
         "date": "FEB 2026 — PRESENT",
         "title": "Computer Engineering",
         "place": "Fırat University · M.Sc.",
-        "text": "Thesis: lung masking and shortcut learning in chest radiograph pneumonia classification. Deep learning, medical image analysis, model generalization."
+        "text": "Thesis: shortcut learning and explainability in chest radiograph classification. Deep learning, medical image analysis, model generalization."
       },
       {
         "date": "SEP 2021 — JUN 2025",
@@ -185,7 +185,7 @@
     "certificatesCta": "View all certificates",
     "contactKicker": "05 / GET IN TOUCH",
     "contactTitle": "A project, a research idea\nor just hello.",
-    "contactText": "Write to me about backend engineering, image analysis research or mobile games.",
+    "contactText": "I'm open to backend roles. Write to me about job opportunities, image analysis research or mobile games.",
     "mail": "Send an email",
     "backTop": "Back to top",
     "footerNote": "Designed with curiosity. Built with care.",
@@ -204,7 +204,7 @@
     "tracksLabel": "Three fields, one engineering discipline",
     "engKicker": "01 / ENTERPRISE BACKEND",
     "engTitle": "Solid foundations,\ntested systems.",
-    "engText": "At Limak Technology I build enterprise-scale .NET systems: Web APIs designed with Clean Architecture and CQRS, role-based authorization, scheduled integration services, CI/CD on Azure DevOps and automated tests at every layer.",
+    "engText": "At Limak Technology I built enterprise-scale .NET systems: Web APIs designed with Clean Architecture and CQRS, role-based authorization, scheduled integration services, CI/CD on Azure DevOps and automated tests at every layer.",
     "researchIntro": "I study whether chest radiograph classifiers look at the lungs or at shortcuts, and how raster-to-vector conversion can be guaranteed by proof rather than by sampling.",
     "statusPublished": "Peer-reviewed · Published",
     "statusPreprint": "Preprint · Zenodo",
